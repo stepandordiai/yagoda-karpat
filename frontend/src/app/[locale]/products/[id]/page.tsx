@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import Container from "@/components/Container/Container";
 import { notFound } from "next/navigation";
@@ -9,6 +9,8 @@ import ProductCard from "@/components/ProductCard/ProductCard";
 import Breadcrumbs from "@/components/common/Breadcrumbs/Breadcrumbs";
 import Faqs from "@/components/Faqs/Faqs";
 import "./ProductPage.scss";
+
+export const dynamicParams = false;
 
 const productPageFaqs = [
 	{
@@ -107,14 +109,12 @@ type ProductPageProps = {
 
 export default async function ProductPage({ params }: ProductPageProps) {
 	const { id, locale } = await params;
-
-	const t = await getTranslations({ locale });
+	setRequestLocale(locale);
+	const t = await getTranslations();
 
 	const product = products.find((product) => product.id === id);
 
-	if (!product) {
-		return notFound();
-	}
+	if (!product) notFound();
 
 	const relatedProducts = products.filter((el) => {
 		return (

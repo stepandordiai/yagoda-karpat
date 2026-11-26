@@ -7,23 +7,27 @@ import { BASE_URL } from "@/lib/constants";
 const pages = [
 	{
 		path: "",
-		changeFrequency: "weekly",
+		changeFrequency: "monthly",
 		priority: 1,
+		lastModified: "2026-11-26",
 	},
 	{
 		path: "/products",
 		changeFrequency: "monthly",
 		priority: 0.8,
+		lastModified: "2026-11-26",
 	},
 	{
 		path: "/for-suppliers",
 		changeFrequency: "monthly",
 		priority: 0.6,
+		lastModified: "2026-11-26",
 	},
 	{
 		path: "/blog",
 		changeFrequency: "monthly",
 		priority: 0.6,
+		lastModified: "2026-11-26",
 	},
 ] as const;
 
@@ -44,7 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		for (const locale of routing.locales) {
 			urls.push({
 				url: `${BASE_URL}/${locale}${page.path}`,
-				lastModified: now,
+				lastModified: page.lastModified,
 				changeFrequency: page.changeFrequency,
 				priority: page.priority,
 				alternates: {
@@ -57,7 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 	const productUrls = routing.locales.flatMap((locale) =>
 		products.map((page) => ({
 			url: `${BASE_URL}/${locale}/products/${page.id}`,
-			lastModified: now,
+			lastModified: "2026-11-26",
 			changeFrequency: "monthly" as const,
 			priority: 0.8,
 			alternates: {
@@ -74,7 +78,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 	const postUrls = routing.locales.flatMap((locale) =>
 		posts.map((post) => ({
 			url: `${BASE_URL}/${locale}/blog/${post.slug}`,
-			lastModified: post.date ? new Date(post.date) : now,
+			lastModified: post.date,
 			changeFrequency: "monthly" as const,
 			priority: 0.6,
 			alternates: {

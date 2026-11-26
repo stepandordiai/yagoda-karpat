@@ -2,12 +2,23 @@ import { notFound } from "next/navigation";
 import posts from "@/data/posts.json";
 import Container from "@/components/Container/Container";
 import Breadcrumbs from "@/components/common/Breadcrumbs/Breadcrumbs";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import getUpdatedDate from "@/utils/getUpdatedDate";
 import { Link } from "@/i18n/navigation";
 import { type Metadata } from "next";
 import { BASE_URL } from "@/lib/constants";
+import { routing } from "@/i18n/routing";
 import "./styles.scss";
+
+// TODO: LEARN THIS
+export function generateStaticParams() {
+	return routing.locales.flatMap((locale) =>
+		posts.map((p) => ({ locale, slug: p.slug })),
+	);
+}
+
+// TODO: LEARN THIS
+export const dynamicParams = false;
 
 export async function generateMetadata({
 	params,
@@ -22,16 +33,18 @@ export async function generateMetadata({
 	const description = t(blog.meta.description);
 	const image = `${blog.img}`;
 
+	const languages = Object.fromEntries(
+		routing.locales.map((l) => [l, `/${l}/blog/${slug}`]),
+	);
+
 	return {
 		title,
 		description,
 		alternates: {
 			canonical: `/${locale}/blog/${slug}`,
 			languages: {
-				en: `/en/blog/${slug}`,
-				uk: `/uk/blog/${slug}`,
-				cs: `/cs/blog/${slug}`,
-				"x-default": `/uk/blog/${slug}`,
+				...languages,
+				"x-default": `/${routing.defaultLocale}/blog/${slug}`,
 			},
 		},
 		openGraph: {
@@ -59,17 +72,14 @@ type BlogPageProps = {
 
 export default async function BlogPage({ params }: BlogPageProps) {
 	const { slug, locale } = await params;
-
-	const t = await getTranslations({ locale });
+	setRequestLocale(locale);
+	const t = await getTranslations();
 
 	const blog = posts.find((p) => p.slug === slug);
 
-	if (!blog) {
-		return notFound();
-	}
+	if (!blog) notFound();
 
 	// TODO: learn this
-	// BlogPosting
 	const jsonLd = {
 		"@context": "https://schema.org",
 		"@type": "BlogPosting",

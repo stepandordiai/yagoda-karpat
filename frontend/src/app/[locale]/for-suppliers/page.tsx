@@ -1,6 +1,6 @@
 import Breadcrumbs from "@/components/common/Breadcrumbs/Breadcrumbs";
 import Container from "@/components/Container/Container";
-import { getTranslations } from "next-intl/server";
+import { setRequestLocale } from "next-intl/server";
 import BusinessHours from "@/components/BusinessHours/BusinessHours";
 import Map from "@/components/Map/Map";
 import Faqs from "@/components/Faqs/Faqs";
@@ -67,8 +67,13 @@ export async function generateMetadata({
 	};
 }
 
-export default async function ForSuppliers() {
-	const t = await getTranslations();
+export default async function ForSuppliers({
+	params,
+}: {
+	params: Promise<{ locale: string }>;
+}) {
+	const { locale } = await params;
+	setRequestLocale(locale);
 
 	return (
 		<main>

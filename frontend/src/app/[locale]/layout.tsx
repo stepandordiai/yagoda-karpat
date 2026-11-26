@@ -11,16 +11,23 @@ import { BASE_URL } from "@/lib/constants";
 import Script from "next/script";
 import ScrollToTop from "@/utils/ScrollToTop";
 import CookieBanner from "@/components/CookieBanner/CookieBanner";
+import { setRequestLocale } from "next-intl/server";
 import "@/scss/globals.scss";
 
 const montserrat = Montserrat({
 	variable: "--font-montserrat",
-	subsets: ["latin", "cyrillic"],
+	subsets: ["latin", "cyrillic", "latin-ext"],
 });
 
 export const metadata: Metadata = {
 	metadataBase: new URL(BASE_URL),
 };
+
+export function generateStaticParams() {
+	return routing.locales.map((locale) => ({ locale }));
+}
+
+export const dynamicParams = false;
 
 type LocaleLayoutProps = {
 	children: React.ReactNode;
@@ -33,9 +40,9 @@ export default async function LocaleLayout({
 }: LocaleLayoutProps) {
 	const { locale } = await params;
 
-	if (!hasLocale(routing.locales, locale)) {
-		notFound();
-	}
+	if (!hasLocale(routing.locales, locale)) notFound();
+
+	setRequestLocale(locale);
 
 	return (
 		// TODO: learn this

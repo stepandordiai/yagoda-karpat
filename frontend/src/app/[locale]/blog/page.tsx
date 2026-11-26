@@ -1,10 +1,11 @@
 import Container from "@/components/Container/Container";
 import posts from "@/data/posts.json";
 import BlogCard from "@/components/BlogCard/BlogCard";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Breadcrumbs from "@/components/common/Breadcrumbs/Breadcrumbs";
 import { Metadata } from "next";
 import { BASE_URL } from "@/lib/constants";
+import { routing } from "@/i18n/routing";
 import "./styles.scss";
 
 export async function generateMetadata({
@@ -17,16 +18,18 @@ export async function generateMetadata({
 
 	const url = `/${locale}/blog`;
 
+	const languages = Object.fromEntries(
+		routing.locales.map((l) => [l, `/${l}/blog`]),
+	);
+
 	return {
 		title: t("blog.meta.title"),
 		description: t("blog.meta.description"),
 		alternates: {
 			canonical: url,
 			languages: {
-				en: "/en/blog",
-				uk: "/uk/blog",
-				cs: "/cs/blog",
-				"x-default": "/uk/blog",
+				...languages,
+				"x-default": `/${routing.defaultLocale}/blog`,
 			},
 		},
 		openGraph: {
@@ -53,8 +56,8 @@ export default async function Blog({
 	params: Promise<{ locale: string }>;
 }) {
 	const { locale } = await params;
-
-	const t = await getTranslations({ locale });
+	setRequestLocale(locale);
+	const t = await getTranslations();
 
 	// TODO: learn this
 	// Blog
@@ -79,8 +82,10 @@ export default async function Blog({
 		<>
 			<script
 				type="application/ld+json"
-				dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-			></script>
+				dangerouslySetInnerHTML={{
+					__html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+				}}
+			/>
 			<main>
 				<Container>
 					<Breadcrumbs title={t("nav.blog")} />
