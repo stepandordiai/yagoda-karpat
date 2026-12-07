@@ -34,7 +34,7 @@ export default async function BusinessHours() {
 							})}
 						>
 							<span>{getWeekday(index, locale)}:</span>
-							<span>{day.hours === "closed" ? t("closed") : day.hours}</span>
+							<span>{day.hours ?? t("closed")}</span>
 						</li>
 					);
 				})}

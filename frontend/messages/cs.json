@@ -69,7 +69,9 @@
 			"heading": "Dostupné produkty",
 			"subheading": "Objevte naši nabídku prémiových rychlomražených (IQF) bobulovin, ovoce a zeleniny pro velkoobchodní export po celé Evropě."
 		},
-		"viewAllProducts": "Zobrazit všechny produkty"
+		"viewAllProducts": "Zobrazit všechny produkty",
+		"pauseVideo": "Pozastavit video na pozadí",
+		"playVideo": "Přehrát video na pozadí"
 	},
 
 	"cookieBanner": {

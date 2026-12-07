@@ -69,7 +69,7 @@ export default function Footer({ products }: FooterProps) {
 						<ArrowUpIcon size={24} />
 					</button>
 					<div className="footer-details">
-						<Link className="footer-logo" href="/">
+						<Link className="footer-logo" href="/" aria-label="Yagoda Karpat">
 							<img src="/logo-img/yagoda-karpat-logo.svg" width={50} alt="" />
 							<span>Yagoda Karpat</span>
 						</Link>

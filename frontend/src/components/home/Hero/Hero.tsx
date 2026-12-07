@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import HeroVideo from "./HeroVideo";
 import "./styles.scss";
 
 export default async function Hero() {
@@ -16,28 +17,10 @@ export default async function Hero() {
 			/>
 			<section className="home-hero" id="home">
 				<div className="hero-container">
-					<video
-						className="home-container__video"
-						loop
-						autoPlay
-						muted
-						playsInline
-						poster="/hero-img-c.png"
-						// TODO: This video is decorative
-						aria-hidden="true"
-					>
-						<source src="/video-c.mp4" type="video/mp4" />
-						Your browser does not support the video tag.
-					</video>
-					<a
-						className="home-container__video-author"
-						href="https://www.pexels.com/@ksnblog/"
-						target="_blank"
-						// TODO: learn this
-						rel="noopener noreferrer"
-					>
-						Sergey k
-					</a>
+					<HeroVideo
+						pauseLabel={t("home.pauseVideo")}
+						playLabel={t("home.playVideo")}
+					/>
 					<h1 className="home-container__title">{t("home.title")}</h1>
 					<p className="home-container__desc">{t("home.sec_title")}</p>
 					<div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>

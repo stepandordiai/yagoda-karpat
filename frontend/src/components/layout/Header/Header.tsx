@@ -66,7 +66,7 @@ export default function Header({ products }: HeaderProps) {
 			<header className="header">
 				<Container>
 					<div className="header-inner">
-						<Link href="/" className="header__logo">
+						<Link href="/" className="header__logo" aria-label="Yagoda Karpat">
 							<img width={30} src="/logo-img/yagoda-karpat-logo.svg" alt="" />
 							<span>Yagoda Karpat</span>
 						</Link>

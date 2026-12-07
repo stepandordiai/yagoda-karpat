@@ -68,7 +68,9 @@
 			"heading": "Available Products",
 			"subheading": "Explore our range of premium IQF frozen berries, fruits, and vegetables available for wholesale export across Europe."
 		},
-		"viewAllProducts": "View all products"
+		"viewAllProducts": "View all products",
+		"pauseVideo": "Pause background video",
+		"playVideo": "Play background video"
 	},
 
 	"cookieBanner": {

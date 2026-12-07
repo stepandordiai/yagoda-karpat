@@ -64,7 +64,9 @@
 			"heading": "Dostępne produkty",
 			"subheading": "Poznaj naszą ofertę wysokiej jakości mrożonych IQF jagód, owoców i warzyw dostępnych w eksporcie hurtowym do całej Europy."
 		},
-		"viewAllProducts": "Zobacz wszystkie produkty"
+		"viewAllProducts": "Zobacz wszystkie produkty",
+		"pauseVideo": "Wstrzymaj wideo w tle",
+		"playVideo": "Odtwórz wideo w tle"
 	},
 	"cookieBanner": {
 		"title": "Używamy plików cookie",

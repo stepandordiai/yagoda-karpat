@@ -64,7 +64,9 @@
 			"heading": "Verfügbare Produkte",
 			"subheading": "Entdecken Sie unser Sortiment an hochwertigen IQF-tiefgekühlten Beeren, Obst und Gemüse – im Großhandel für den Export in ganz Europa."
 		},
-		"viewAllProducts": "Alle Produkte ansehen"
+		"viewAllProducts": "Alle Produkte ansehen",
+		"pauseVideo": "Hintergrundvideo pausieren",
+		"playVideo": "Hintergrundvideo abspielen"
 	},
 	"cookieBanner": {
 		"title": "Wir verwenden Cookies",
