@@ -9,7 +9,7 @@ const pages = [
 		path: "",
 		changeFrequency: "monthly",
 		priority: 1,
-		lastModified: "2026-11-26",
+		lastModified: "2026-12-11",
 	},
 	{
 		path: "/products",
@@ -33,7 +33,6 @@ const pages = [
 
 export default function sitemap(): MetadataRoute.Sitemap {
 	const urls: MetadataRoute.Sitemap = [];
-	const now = new Date();
 
 	for (const page of pages) {
 		const alternates: Record<string, string> = {};

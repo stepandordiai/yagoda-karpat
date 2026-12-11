@@ -140,7 +140,7 @@
 				"text5": "Wählen Sie Kulturheidelbeeren, wenn Sie große, gleichmäßige, feste ganze Beeren brauchen, die ihre Form behalten und auf einem Produkt attraktiv aussehen. Wählen Sie Waldheidelbeeren, wenn Farbtiefe, Geschmacksintensität oder Anthocyangehalt das Ergebnis bestimmen – Backfüllungen, Milchprodukte, Konfitüren, Säfte, Konzentrate und Extrakte. Viele Hersteller nutzen beide für unterschiedliche Linien. Der Fehler ist, sie im Spezifikationsblatt als austauschbar zu behandeln, obwohl sie es im Inneren der Frucht eindeutig nicht sind."
 			},
 			"cta": {
-				"text": "Wir liefern IQF-tiefgekühlte Waldheidelbeeren (Vaccinium myrtillus), handgepflückt in den ukrainischen Karpaten – bis zum Kern dunkelviolett, mit dem Anthocyangehalt, auf den industrielle Einkäufer setzen. HACCP- & Bio-zertifiziert, MOQ 500 kg, FCA/DAP/DDP in die gesamte EU.",
+				"text": "Wir liefern IQF-tiefgekühlte Waldheidelbeeren (Vaccinium myrtillus), handgepflückt in den ukrainischen Karpaten – bis zum Kern dunkelviolett, mit dem Anthocyangehalt, auf den industrielle Einkäufer setzen. HACCP- & Bio-zertifiziert, MOQ 20 t, FCA/DAP/DDP in die gesamte EU.",
 				"productLinkLabel": "IQF-tiefgekühlte Waldheidelbeeren ansehen"
 			}
 		}
@@ -201,7 +201,7 @@
 				"roseHip": "September–Oktober"
 			},
 			"cta": {
-				"text": "Yagoda Karpat liefert IQF-tiefgekühlte und getrocknete Rohwaren aus den ukrainischen Karpaten – geerntet in der Hochsaison unter kontrollierter Qualität. HACCP- & Bio-zertifiziert, MOQ 500 kg, FCA/DAP/DDP in die gesamte EU.",
+				"text": "Yagoda Karpat liefert IQF-tiefgekühlte und getrocknete Rohwaren aus den ukrainischen Karpaten – geerntet in der Hochsaison unter kontrollierter Qualität. HACCP- & Bio-zertifiziert, MOQ 20 t, FCA/DAP/DDP in die gesamte EU.",
 				"productLinkLabel": "Alle Produkte ansehen"
 			}
 		}
@@ -209,7 +209,7 @@
 	"frozenBilberries": {
 		"meta": {
 			"title": "IQF Waldheidelbeeren tiefgekühlt | Großhandel Ukraine",
-			"description": "IQF-tiefgekühlte Waldheidelbeeren (Vaccinium myrtillus), handgepflückt in den ukrainischen Karpaten. HACCP, Bio-Partien möglich, MOQ 500 kg. FCA, DAP, DDP EU."
+			"description": "IQF-tiefgekühlte Waldheidelbeeren (Vaccinium myrtillus), handgepflückt in den ukrainischen Karpaten. HACCP, Bio-Partien möglich, MOQ 20 t. FCA, DAP, DDP EU."
 		},
 		"heading": "Tiefgekühlte Waldheidelbeeren (IQF)",
 		"description": [
@@ -231,7 +231,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, Blätter und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Industrie-Oktabins à 400 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -256,7 +256,7 @@
 	"frozenLingonberries": {
 		"meta": {
 			"title": "IQF Preiselbeeren tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Preiselbeeren (Vaccinium vitis-idaea) aus den ukrainischen Karpaten im Großhandel. HACCP & Bio, MOQ 500 kg. Export FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Preiselbeeren (Vaccinium vitis-idaea) aus den ukrainischen Karpaten im Großhandel. HACCP & Bio, MOQ 20 t. Export FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Preiselbeeren (IQF)",
 		"description": [
@@ -278,7 +278,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, Blätter und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Industrie-Oktabins à 400 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -303,7 +303,7 @@
 	"frozenRoseHips": {
 		"meta": {
 			"title": "IQF Hagebutten tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Hagebutten (Rosa canina) mit viel Vitamin C aus den ukrainischen Karpaten. HACCP & Bio, MOQ 500 kg. Export FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Hagebutten (Rosa canina) mit viel Vitamin C aus den ukrainischen Karpaten. HACCP & Bio, MOQ 20 t. Export FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Hagebutten (IQF)",
 		"description": [
@@ -325,7 +325,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, Kelchblätter und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Industrie-Oktabins à 400 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -350,7 +350,7 @@
 	"frozenPlums": {
 		"meta": {
 			"title": "IQF Pflaumen tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Pflaumen aus Obstgärten der ukrainischen Karpaten – ganz, halbiert oder entsteint. HACCP & Bio, MOQ 500 kg. Export FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Pflaumen aus Obstgärten der ukrainischen Karpaten – ganz, halbiert oder entsteint. HACCP & Bio, MOQ 20 t. Export FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Pflaumen (IQF)",
 		"description": [
@@ -372,7 +372,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, Blätter und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Kartons à 10 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -397,7 +397,7 @@
 	"driedPlums": {
 		"meta": {
 			"title": "Getrocknete ganze Pflaumen | Großhandel aus der Ukraine",
-			"description": "Getrocknete ganze Pflaumen aus den Karpaten – mit Stein, natürlich getrocknet, ohne Zusätze oder Glycerin. HACCP & Bio, MOQ 500 kg. FCA/DAP/DDP in die EU."
+			"description": "Getrocknete ganze Pflaumen aus den Karpaten – mit Stein, natürlich getrocknet, ohne Zusätze oder Glycerin. HACCP & Bio, MOQ 20 t. FCA/DAP/DDP in die EU."
 		},
 		"heading": "Natürlich getrocknete ganze Pflaumen",
 		"description": [
@@ -419,7 +419,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, beschädigte Früchte und Fremdkörper entfernt",
 			"storage": "Kühl und trocken, vor direkter Sonneneinstrahlung geschützt",
 			"packaging": "Kartons à 10 kg oder Säcke à 25 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -444,7 +444,7 @@
 	"prunes": {
 		"meta": {
 			"title": "Entsteinte Trockenpflaumen | Großhandel aus der Ukraine",
-			"description": "Entsteinte Trockenpflaumen (Prunus domestica), weich, kalibriert, ohne Zuckerzusatz. Obstgärten der Karpaten, HACCP & Bio, MOQ 500 kg. FCA/DAP/DDP in die EU."
+			"description": "Entsteinte Trockenpflaumen (Prunus domestica), weich, kalibriert, ohne Zuckerzusatz. Obstgärten der Karpaten, HACCP & Bio, MOQ 20 t. FCA/DAP/DDP in die EU."
 		},
 		"heading": "Entsteinte Trockenpflaumen",
 		"description": [
@@ -466,7 +466,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, Steinfragmente und Fremdkörper entfernt",
 			"storage": "Kühl und trocken, vor direkter Sonneneinstrahlung geschützt",
 			"packaging": "Kartons à 10 kg mit PE-Innenbeutel",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -491,7 +491,7 @@
 	"frozenElderberries": {
 		"meta": {
 			"title": "IQF Holunderbeeren tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Holunderbeeren (Sambucus nigra) für Sirupe, Extrakte & Naturfarbstoffe. Aus den Karpaten, HACCP & Bio, MOQ 500 kg. FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Holunderbeeren (Sambucus nigra) für Sirupe, Extrakte & Naturfarbstoffe. Aus den Karpaten, HACCP & Bio, MOQ 20 t. FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Holunderbeeren (IQF)",
 		"description": [
@@ -513,7 +513,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, Blätter und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Industrie-Oktabins à 400 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -538,7 +538,7 @@
 	"frozenStrawberries": {
 		"meta": {
 			"title": "IQF Erdbeeren tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Erdbeeren – ganz, kalibriert, in Scheiben, gewürfelt oder als Püree. Aus den Karpaten, HACCP & Bio, MOQ 500 kg. FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Erdbeeren – ganz, kalibriert, in Scheiben, gewürfelt oder als Püree. Aus den Karpaten, HACCP & Bio, MOQ 20 t. FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Erdbeeren (IQF)",
 		"description": [
@@ -560,7 +560,7 @@
 			"cleaning": "Sortiert und gereinigt; Kelche, Stiele und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Kartons à 10 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -585,7 +585,7 @@
 	"frozenRaspberries": {
 		"meta": {
 			"title": "IQF Himbeeren tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Himbeeren von Betrieben in den Karpaten – ganz, Bruch oder Püree. HACCP & Bio, MOQ 500 kg. Großhandelsexport FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Himbeeren von Betrieben in den Karpaten – ganz, Bruch oder Püree. HACCP & Bio, MOQ 20 t. Großhandelsexport FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Himbeeren (IQF)",
 		"description": [
@@ -607,7 +607,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, Blätter und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Kartons à 10 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -632,7 +632,7 @@
 	"frozenApricots": {
 		"meta": {
 			"title": "IQF Aprikosen tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Aprikosen aus Obstgärten der Karpaten – halbiert und entsteint oder gewürfelt. HACCP & Bio, MOQ 500 kg. Export FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Aprikosen aus Obstgärten der Karpaten – halbiert und entsteint oder gewürfelt. HACCP & Bio, MOQ 20 t. Export FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Aprikosen (IQF)",
 		"description": [
@@ -654,7 +654,7 @@
 			"cleaning": "Sortiert und gereinigt; Steine, Stiele und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Kartons à 10 kg oder mehrlagige Papiersäcke à 25 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -679,7 +679,7 @@
 	"frozenRedBellPeppers": {
 		"meta": {
 			"title": "IQF Rote Paprika tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte rote Paprika von Betrieben in den Karpaten – Würfel, Streifen oder Hälften. HACCP, MOQ 500 kg. Großhandelsexport FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte rote Paprika von Betrieben in den Karpaten – Würfel, Streifen oder Hälften. HACCP, MOQ 20 t. Großhandelsexport FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte rote Paprika (IQF)",
 		"description": [
@@ -701,7 +701,7 @@
 			"cleaning": "Stiele, Kerne, Scheidewände und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Kartons à 10 kg oder mehrlagige Papiersäcke à 25 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Konventioneller Anbau",
@@ -726,7 +726,7 @@
 	"frozenGreenBellPeppers": {
 		"meta": {
 			"title": "IQF Grüne Paprika tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte grüne Paprika von Betrieben in den Karpaten – Würfel, Streifen oder Hälften. HACCP, MOQ 500 kg. Großhandelsexport FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte grüne Paprika von Betrieben in den Karpaten – Würfel, Streifen oder Hälften. HACCP, MOQ 20 t. Großhandelsexport FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte grüne Paprika (IQF)",
 		"description": [
@@ -748,7 +748,7 @@
 			"cleaning": "Stiele, Kerne, Scheidewände und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Kartons à 10 kg oder mehrlagige Papiersäcke à 25 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Konventioneller Anbau",
@@ -773,7 +773,7 @@
 	"frozenYellowBellPeppers": {
 		"meta": {
 			"title": "IQF Gelbe Paprika tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte gelbe Paprika von Betrieben in den Karpaten – Würfel, Streifen oder Hälften. HACCP, MOQ 500 kg. Export FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte gelbe Paprika von Betrieben in den Karpaten – Würfel, Streifen oder Hälften. HACCP, MOQ 20 t. Export FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte gelbe Paprika (IQF)",
 		"description": [
@@ -795,7 +795,7 @@
 			"cleaning": "Stiele, Kerne, Scheidewände und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Kartons à 10 kg oder mehrlagige Papiersäcke à 25 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Konventioneller Anbau",
@@ -820,7 +820,7 @@
 	"frozenMixedBellPeppers": {
 		"meta": {
 			"title": "IQF Paprika-Mix tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlter Paprika-Mix (rot, gelb, grün) – Würfel oder Streifen, Mischverhältnis nach Wunsch. Karpaten, HACCP, MOQ 500 kg. FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlter Paprika-Mix (rot, gelb, grün) – Würfel oder Streifen, Mischverhältnis nach Wunsch. Karpaten, HACCP, MOQ 20 t. FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlter Paprika-Mix (IQF)",
 		"description": [
@@ -842,7 +842,7 @@
 			"cleaning": "Stiele, Kerne, Scheidewände und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Kartons à 10 kg oder mehrlagige Papiersäcke à 25 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Konventioneller Anbau",
@@ -867,7 +867,7 @@
 	"frozenPorciniMushrooms": {
 		"meta": {
 			"title": "IQF Steinpilze tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Steinpilze (Boletus edulis), ganz oder in Scheiben. Aus den Karpaten, HACCP, MOQ 500 kg. Großhandelsexport FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Steinpilze (Boletus edulis), ganz oder in Scheiben. Aus den Karpaten, HACCP, MOQ 20 t. Großhandelsexport FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Steinpilze (IQF)",
 		"description": [
@@ -889,7 +889,7 @@
 			"cleaning": "Nach Größe sortiert; Erdreste, beschädigte Pilze und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Kartons à 10 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Wildsammlung, nicht bio-zertifiziert",
@@ -1102,7 +1102,7 @@
 	"frozenSourCherries": {
 		"meta": {
 			"title": "IQF Sauerkirschen tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Sauerkirschen (Prunus cerasus) – entsteint, tiefrot, frische Säure. Obstgärten der Karpaten, HACCP & Bio, MOQ 500 kg. FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Sauerkirschen (Prunus cerasus) – entsteint, tiefrot, frische Säure. Obstgärten der Karpaten, HACCP & Bio, MOQ 20 t. FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Sauerkirschen (IQF)",
 		"description": [
@@ -1124,7 +1124,7 @@
 			"cleaning": "Sortiert und gereinigt; Reststeinkontrolle; Stiele und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Kartons à 10 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -1149,7 +1149,7 @@
 	"frozenHoneyMushrooms": {
 		"meta": {
 			"title": "IQF Hallimasch tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlter Hallimasch (Armillaria mellea) aus den Karpaten – ganz, kleine Hüte. HACCP, MOQ 500 kg. Großhandelsexport FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlter Hallimasch (Armillaria mellea) aus den Karpaten – ganz, kleine Hüte. HACCP, MOQ 20 t. Großhandelsexport FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlter Hallimasch (IQF)",
 		"description": [
@@ -1171,7 +1171,7 @@
 			"cleaning": "Nach Größe sortiert; Erdreste, überständige Pilze und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Kartons à 10 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Wildsammlung, nicht bio-zertifiziert",
@@ -1196,7 +1196,7 @@
 	"frozenBlackberries": {
 		"meta": {
 			"title": "IQF Brombeeren tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Brombeeren (Rubus fruticosus) aus den Karpaten – ganze Beeren, tiefe Farbe, feste Struktur. HACCP & Bio, MOQ 500 kg. FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Brombeeren (Rubus fruticosus) aus den Karpaten – ganze Beeren, tiefe Farbe, feste Struktur. HACCP & Bio, MOQ 20 t. FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Brombeeren (IQF)",
 		"description": [
@@ -1218,7 +1218,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, Blätter, unreife Beeren und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Kartons à 10 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -1243,7 +1243,7 @@
 	"frozenGrapes": {
 		"meta": {
 			"title": "IQF Weintrauben tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte kernlose Weintrauben aus Weinbergen der Karpaten – ganz, entrappt, rieselfähig. HACCP & Bio, MOQ 500 kg. Export FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte kernlose Weintrauben aus Weinbergen der Karpaten – ganz, entrappt, rieselfähig. HACCP & Bio, MOQ 20 t. Export FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Weintrauben (IQF)",
 		"description": [
@@ -1265,7 +1265,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, beschädigte Beeren und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Kartons à 10 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -1290,7 +1290,7 @@
 	"frozenCorn": {
 		"meta": {
 			"title": "IQF Zuckermais tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlter Zuckermais von Betrieben in den Karpaten – Körner oder Kolben, blanchiert, rieselfähig. HACCP & Bio, MOQ 500 kg. FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlter Zuckermais von Betrieben in den Karpaten – Körner oder Kolben, blanchiert, rieselfähig. HACCP & Bio, MOQ 20 t. FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlter Zuckermais (IQF)",
 		"description": [
@@ -1312,7 +1312,7 @@
 			"cleaning": "Sortiert und gereinigt; beschädigte Körner, Kolbenreste, Lieschblätter und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Kartons à 10 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -1337,7 +1337,7 @@
 	"frozenBlackCurrants": {
 		"meta": {
 			"title": "IQF Schwarze Johannisbeeren tiefgekühlt | Großhandel",
-			"description": "IQF-tiefgekühlte Schwarze Johannisbeeren (Ribes nigrum) – viel Vitamin C, für Saft & Verarbeitung. Karpaten, HACCP & Bio, MOQ 500 kg. FCA/DAP/DDP in die EU."
+			"description": "IQF-tiefgekühlte Schwarze Johannisbeeren (Ribes nigrum) – viel Vitamin C, für Saft & Verarbeitung. Karpaten, HACCP & Bio, MOQ 20 t. FCA/DAP/DDP in die EU."
 		},
 		"heading": "Tiefgekühlte Schwarze Johannisbeeren (IQF)",
 		"description": [
@@ -1359,7 +1359,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, Blätter und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Industrie-Oktabins à 400 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -1384,7 +1384,7 @@
 	"frozenChokeberries": {
 		"meta": {
 			"title": "IQF Aroniabeeren tiefgekühlt | Großhandel aus der Ukraine",
-			"description": "IQF-tiefgekühlte Aroniabeeren (Aronia melanocarpa) – reich an Polyphenolen & Anthocyanen, für Saft & Extrakte. Karpaten, HACCP, MOQ 500 kg. FCA/DAP/DDP EU."
+			"description": "IQF-tiefgekühlte Aroniabeeren (Aronia melanocarpa) – reich an Polyphenolen & Anthocyanen, für Saft & Extrakte. Karpaten, HACCP, MOQ 20 t. FCA/DAP/DDP EU."
 		},
 		"heading": "Tiefgekühlte Aroniabeeren (IQF)",
 		"description": [
@@ -1406,7 +1406,7 @@
 			"cleaning": "Gereinigt: Stiele, Blätter und Fremdkörper entfernt; ungereinigt nach Vereinbarung",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Industrie-Oktabins à 400 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -1431,7 +1431,7 @@
 	"frozenWildBogBilberries": {
 		"meta": {
 			"title": "IQF Wilde Rauschbeeren tiefgekühlt | Großhandel Ukraine",
-			"description": "IQF-tiefgekühlte wilde Rauschbeeren (Vaccinium uliginosum) – handgepflückt in den Karpaten, tiefe Farbe, viele Anthocyane. HACCP, MOQ 500 kg. FCA/DAP/DDP EU."
+			"description": "IQF-tiefgekühlte wilde Rauschbeeren (Vaccinium uliginosum) – handgepflückt in den Karpaten, tiefe Farbe, viele Anthocyane. HACCP, MOQ 20 t. FCA/DAP/DDP EU."
 		},
 		"heading": "Tiefgekühlte wilde Rauschbeeren (IQF)",
 		"description": [
@@ -1453,7 +1453,7 @@
 			"cleaning": "Sortiert und gereinigt; Stiele, Blätter, unreife Beeren und Fremdkörper entfernt",
 			"storage": "–18 °C oder kälter",
 			"packaging": "Mehrlagige Papiersäcke à 25 kg oder Industrie-Oktabins à 400 kg",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Chargenrückverfolgbarkeit von der Ernte bis zum Endprodukt",
 			"foodSafety": "Verarbeitung nach HACCP-Grundsätzen",
 			"organic": "Bio-zertifizierte Partien auf Anfrage und je nach Verfügbarkeit",
@@ -1482,7 +1482,8 @@
 	"ourCertificates": {
 		"desc": "Wir halten höchste Sicherheits- und Qualitätsstandards ein, bestätigt durch unsere HACCP- und Bio-Zertifikate. Unsere Produkte werden aus sorgfältig ausgewählten Rohwaren hergestellt und durchlaufen in jeder Produktionsstufe eine mehrstufige Kontrolle. Diese internationalen Zertifizierungen gewährleisten, dass unsere Beeren, Obst und Gemüse natürlich, sicher und vollständig konform mit den Anforderungen der ökologischen Produktion sind.",
 		"viewCertificate": "Zertifikat ansehen",
-		"downloadCertificate": "Zertifikat herunterladen"
+		"downloadCertificate": "Zertifikat herunterladen",
+		"verifyCertificate": "Zertifikat prüfen"
 	},
 	"footer": {
 		"navigation": "Navigation",

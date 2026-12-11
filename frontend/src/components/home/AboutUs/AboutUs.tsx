@@ -18,7 +18,10 @@ export default async function AboutUs({ productsLength }: AboutUsProps) {
 				{t.raw("about_us.description").map((paragraph: string, i: number) => {
 					return <p key={i}>{paragraph}</p>;
 				})}
-				<AboutUsClient productsLength={productsLength} />
+				<AboutUsClient
+					productsLength={productsLength}
+					years={new Date().getFullYear() - 2010}
+				/>
 			</div>
 			<Gallery />
 			<h3 className="world-map__title">{t("about_us.map_title")}</h3>

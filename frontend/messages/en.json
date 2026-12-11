@@ -152,7 +152,7 @@
 				"text5": "Choose cultivated blueberries when you need large, uniform, firm whole berries that hold their shape and look attractive on top of a product. Choose wild bilberries when colour depth, flavour intensity or anthocyanin content is what drives the end result — bakery fillings, dairy, jams, juices, concentrates and extracts. Many manufacturers use both, for different lines. The mistake is treating them as interchangeable on a spec sheet when, inside the fruit, they clearly are not."
 			},
 			"cta": {
-				"text": "We supply IQF wild bilberries (Vaccinium myrtillus), hand-harvested in the Ukrainian Carpathians — dark purple to the core, with the anthocyanin content industrial buyers rely on. HACCP & Organic certified, MOQ 500 kg, FCA/DAP/DDP across the EU.",
+				"text": "We supply IQF wild bilberries (Vaccinium myrtillus), hand-harvested in the Ukrainian Carpathians — dark purple to the core, with the anthocyanin content industrial buyers rely on. HACCP & Organic certified, MOQ 20 t, FCA/DAP/DDP across the EU.",
 				"productLinkLabel": "See IQF frozen bilberries"
 			}
 		}
@@ -214,7 +214,7 @@
 				"roseHip": "September–October"
 			},
 			"cta": {
-				"text": "Yagoda Karpat supplies IQF frozen and dried raw material from the Ukrainian Carpathians — harvested at peak season under controlled quality. HACCP & Organic certified, MOQ 500 kg, FCA/DAP/DDP across the EU.",
+				"text": "Yagoda Karpat supplies IQF frozen and dried raw material from the Ukrainian Carpathians — harvested at peak season under controlled quality. HACCP & Organic certified, MOQ 20 t, FCA/DAP/DDP across the EU.",
 				"productLinkLabel": "View all products"
 			}
 		}
@@ -223,7 +223,7 @@
 	"frozenBilberries": {
 		"meta": {
 			"title": "IQF Frozen Wild Bilberries | Bulk Supplier from Ukraine",
-			"description": "IQF frozen wild bilberries (Vaccinium myrtillus), hand-harvested in the Ukrainian Carpathians. HACCP-certified processing, organic lots available, MOQ 500 kg. FCA, DAP & DDP across the EU."
+			"description": "IQF frozen wild bilberries (Vaccinium myrtillus), hand-harvested in the Ukrainian Carpathians. HACCP-certified processing, organic lots available, MOQ 20 t. FCA, DAP & DDP across the EU."
 		},
 		"heading": "IQF Frozen Bilberries",
 		"description": [
@@ -245,7 +245,7 @@
 			"cleaning": "Sorted and cleaned; stems, leaves and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 400 kg industrial octabins",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -271,7 +271,7 @@
 	"frozenLingonberries": {
 		"meta": {
 			"title": "IQF Frozen Lingonberries | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen lingonberries (Vaccinium vitis-idaea) from the Ukrainian Carpathians. HACCP & Organic certified, MOQ 500 kg. Wholesale export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen lingonberries (Vaccinium vitis-idaea) from the Ukrainian Carpathians. HACCP & Organic certified, MOQ 20 t. Wholesale export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Lingonberries",
 		"description": [
@@ -293,7 +293,7 @@
 			"cleaning": "Sorted and cleaned; stems, leaves and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 400 kg industrial octabins",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -319,7 +319,7 @@
 	"frozenRoseHips": {
 		"meta": {
 			"title": "IQF Frozen Rose Hips | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen rose hips (Rosa canina), high in vitamin C, from the Ukrainian Carpathians. HACCP & Organic, MOQ 500 kg. Export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen rose hips (Rosa canina), high in vitamin C, from the Ukrainian Carpathians. HACCP & Organic, MOQ 20 t. Export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Rose Hips",
 		"description": [
@@ -341,7 +341,7 @@
 			"cleaning": "Sorted and cleaned; stalks, sepals and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 400 kg industrial octabins",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -367,7 +367,7 @@
 	"frozenPlums": {
 		"meta": {
 			"title": "IQF Frozen Plums | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen plums from Ukrainian Carpathian orchards — whole, halved or pitted. HACCP & Organic certified, MOQ 500 kg. Wholesale export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen plums from Ukrainian Carpathian orchards — whole, halved or pitted. HACCP & Organic certified, MOQ 20 t. Wholesale export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Plums",
 		"description": [
@@ -389,7 +389,7 @@
 			"cleaning": "Sorted and cleaned; stalks, leaves and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 10 kg carton boxes",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -415,7 +415,7 @@
 	"driedPlums": {
 		"meta": {
 			"title": "Dried Whole Plums | Bulk Supplier from Ukraine",
-			"description": "Bulk dried whole plums from Ukrainian Carpathian orchards — unpitted, naturally dried, no additives or glycerin. HACCP & Organic, MOQ 500 kg. Wholesale export FCA/DAP/DDP to the EU."
+			"description": "Bulk dried whole plums from Ukrainian Carpathian orchards — unpitted, naturally dried, no additives or glycerin. HACCP & Organic, MOQ 20 t. Wholesale export FCA/DAP/DDP to the EU."
 		},
 		"heading": "Naturally Dried Whole Plums",
 		"description": [
@@ -437,7 +437,7 @@
 			"cleaning": "Sorted and cleaned; stalks, damaged fruits and foreign matter removed",
 			"storage": "Cool, dry place away from direct sunlight",
 			"packaging": "10 kg carton boxes or 25 kg bags",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -463,7 +463,7 @@
 	"prunes": {
 		"meta": {
 			"title": "Pitted Prunes | Bulk Supplier from Ukraine",
-			"description": "Bulk pitted prunes (Prunus domestica), soft, calibrated, no added sugar. Carpathian orchards, HACCP & Organic, MOQ 500 kg. Export FCA/DAP/DDP to the EU."
+			"description": "Bulk pitted prunes (Prunus domestica), soft, calibrated, no added sugar. Carpathian orchards, HACCP & Organic, MOQ 20 t. Export FCA/DAP/DDP to the EU."
 		},
 		"heading": "Pitted Prunes",
 		"description": [
@@ -485,7 +485,7 @@
 			"cleaning": "Sorted and cleaned; stalks, stone fragments and foreign matter removed",
 			"storage": "Cool, dry place away from direct sunlight",
 			"packaging": "10 kg carton boxes with PE liner",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -511,7 +511,7 @@
 	"frozenElderberries": {
 		"meta": {
 			"title": "IQF Frozen Elderberries | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen elderberries (Sambucus nigra) for syrups, extracts & natural colour. Carpathian origin, HACCP & Organic, MOQ 500 kg. Export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen elderberries (Sambucus nigra) for syrups, extracts & natural colour. Carpathian origin, HACCP & Organic, MOQ 20 t. Export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Elderberries",
 		"description": [
@@ -533,7 +533,7 @@
 			"cleaning": "Sorted and cleaned; stems, leaves and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 400 kg industrial octabins",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -559,7 +559,7 @@
 	"frozenStrawberries": {
 		"meta": {
 			"title": "IQF Frozen Strawberries | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen strawberries — whole, calibrated, sliced, diced or purée. Carpathian farms, HACCP & Organic, MOQ 500 kg. Export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen strawberries — whole, calibrated, sliced, diced or purée. Carpathian farms, HACCP & Organic, MOQ 20 t. Export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Strawberries",
 		"description": [
@@ -581,7 +581,7 @@
 			"cleaning": "Sorted and cleaned; calyxes, stems and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 10 kg carton boxes",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -607,7 +607,7 @@
 	"frozenRaspberries": {
 		"meta": {
 			"title": "IQF Frozen Raspberries | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen raspberries from Ukrainian Carpathian farms — whole, crumble/broken or purée. HACCP & Organic, MOQ 500 kg. Wholesale export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen raspberries from Ukrainian Carpathian farms — whole, crumble/broken or purée. HACCP & Organic, MOQ 20 t. Wholesale export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Raspberries",
 		"description": [
@@ -629,7 +629,7 @@
 			"cleaning": "Sorted and cleaned; stems, leaves and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "10 kg carton boxes",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -655,7 +655,7 @@
 	"frozenApricots": {
 		"meta": {
 			"title": "IQF Frozen Apricots | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen apricots from Ukrainian Carpathian orchards — halved and pitted or diced. HACCP & Organic, MOQ 500 kg. Wholesale export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen apricots from Ukrainian Carpathian orchards — halved and pitted or diced. HACCP & Organic, MOQ 20 t. Wholesale export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Apricots",
 		"description": [
@@ -677,7 +677,7 @@
 			"cleaning": "Sorted and cleaned; stones, stalks and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "10 kg carton boxes or 25 kg multi-layer paper bags",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -703,7 +703,7 @@
 	"frozenRedBellPeppers": {
 		"meta": {
 			"title": "IQF Frozen Red Bell Peppers | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen red bell peppers from Ukrainian Carpathian farms — diced, strips or halves. HACCP certified, MOQ 500 kg. Wholesale export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen red bell peppers from Ukrainian Carpathian farms — diced, strips or halves. HACCP certified, MOQ 20 t. Wholesale export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Red Bell Peppers",
 		"description": [
@@ -725,7 +725,7 @@
 			"cleaning": "Stalks, seeds, membranes and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "10 kg carton boxes or 25 kg multi-layer paper bags",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Conventionally grown",
@@ -751,7 +751,7 @@
 	"frozenGreenBellPeppers": {
 		"meta": {
 			"title": "IQF Frozen Green Bell Peppers | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen green bell peppers from Carpathian farms — diced, strips or halves. HACCP certified, MOQ 500 kg. Wholesale export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen green bell peppers from Carpathian farms — diced, strips or halves. HACCP certified, MOQ 20 t. Wholesale export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Green Bell Peppers",
 		"description": [
@@ -773,7 +773,7 @@
 			"cleaning": "Stalks, seeds, membranes and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "10 kg carton boxes or 25 kg multi-layer paper bags",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Conventionally grown",
@@ -799,7 +799,7 @@
 	"frozenYellowBellPeppers": {
 		"meta": {
 			"title": "IQF Frozen Yellow Bell Peppers | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen yellow bell peppers from Carpathian farms — diced, strips or halves. HACCP certified, MOQ 500 kg. Export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen yellow bell peppers from Carpathian farms — diced, strips or halves. HACCP certified, MOQ 20 t. Export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Yellow Bell Peppers",
 		"description": [
@@ -821,7 +821,7 @@
 			"cleaning": "Stalks, seeds, membranes and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "10 kg carton boxes or 25 kg multi-layer paper bags",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Conventionally grown",
@@ -847,7 +847,7 @@
 	"frozenMixedBellPeppers": {
 		"meta": {
 			"title": "IQF Frozen Mixed Pepper | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen mixed bell peppers (red, yellow, green) — diced or strips, blended to ratio. Carpathian farms, HACCP, MOQ 500 kg. Export FCA/DAP/DDP EU."
+			"description": "Bulk IQF frozen mixed bell peppers (red, yellow, green) — diced or strips, blended to ratio. Carpathian farms, HACCP, MOQ 20 t. Export FCA/DAP/DDP EU."
 		},
 		"heading": "IQF Frozen Mixed Bell Peppers",
 		"description": [
@@ -869,7 +869,7 @@
 			"cleaning": "Stalks, seeds, membranes and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "10 kg carton boxes or 25 kg multi-layer paper bags",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Conventionally grown",
@@ -895,7 +895,7 @@
 	"frozenPorciniMushrooms": {
 		"meta": {
 			"title": "IQF Frozen Porcini / Cep Mushrooms | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen porcini / cep mushrooms (Boletus edulis), whole or sliced. Carpathian origin, HACCP, MOQ 500 kg. Wholesale export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen porcini / cep mushrooms (Boletus edulis), whole or sliced. Carpathian origin, HACCP, MOQ 20 t. Wholesale export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Porcini Mushrooms",
 		"description": [
@@ -917,7 +917,7 @@
 			"cleaning": "Graded by size; soil residue, damaged mushrooms and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "10 kg carton boxes",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Wild-harvested, not organic-certified",
@@ -1135,7 +1135,7 @@
 	"frozenSourCherries": {
 		"meta": {
 			"title": "IQF Frozen Sour Cherries | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen sour cherries (Prunus cerasus) — pitted, deep red, bright acidity. Carpathian orchards, HACCP & Organic, MOQ 500 kg. Export FCA/DAP/DDP EU."
+			"description": "Bulk IQF frozen sour cherries (Prunus cerasus) — pitted, deep red, bright acidity. Carpathian orchards, HACCP & Organic, MOQ 20 t. Export FCA/DAP/DDP EU."
 		},
 		"heading": "IQF Frozen Sour Cherries",
 		"description": [
@@ -1157,7 +1157,7 @@
 			"cleaning": "Sorted and cleaned; residual stone control; stalks and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 10 kg carton boxes",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -1183,7 +1183,7 @@
 	"frozenHoneyMushrooms": {
 		"meta": {
 			"title": "IQF Frozen Honey Mushrooms | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen honey mushrooms / honey fungus (Armillaria mellea) from the Carpathians — whole, small-capped. HACCP, MOQ 500 kg. Export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen honey mushrooms / honey fungus (Armillaria mellea) from the Carpathians — whole, small-capped. HACCP, MOQ 20 t. Export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Honey Mushrooms",
 		"description": [
@@ -1205,7 +1205,7 @@
 			"cleaning": "Graded by size; soil residue, overgrown mushrooms and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "10 kg carton boxes",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Wild-harvested, not organic-certified",
@@ -1231,7 +1231,7 @@
 	"frozenBlackberries": {
 		"meta": {
 			"title": "IQF Frozen Blackberries | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen blackberries (Rubus fruticosus) from the Carpathians — whole grade, deep colour, firm structure. HACCP & Organic, MOQ 500 kg. Export FCA/DAP/DDP EU."
+			"description": "Bulk IQF frozen blackberries (Rubus fruticosus) from the Carpathians — whole grade, deep colour, firm structure. HACCP & Organic, MOQ 20 t. Export FCA/DAP/DDP EU."
 		},
 		"heading": "IQF Frozen Blackberries",
 		"description": [
@@ -1253,7 +1253,7 @@
 			"cleaning": "Sorted and cleaned; stalks, leaves, unripe berries and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 10 kg carton boxes",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -1279,7 +1279,7 @@
 	"frozenGrapes": {
 		"meta": {
 			"title": "IQF Frozen Grapes | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen seedless grapes from Carpathian vineyards — whole, de-stemmed, free-flowing. HACCP & Organic, MOQ 500 kg. Export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen seedless grapes from Carpathian vineyards — whole, de-stemmed, free-flowing. HACCP & Organic, MOQ 20 t. Export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Grapes",
 		"description": [
@@ -1301,7 +1301,7 @@
 			"cleaning": "Sorted and cleaned; stems, damaged berries and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 10 kg carton boxes",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -1327,7 +1327,7 @@
 	"frozenCorn": {
 		"meta": {
 			"title": "IQF Frozen Sweet Corn | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen sweet corn from Carpathian farms — kernels or cob, blanched, free-flowing. HACCP & Organic, MOQ 500 kg. Export FCA/DAP/DDP to the EU."
+			"description": "Bulk IQF frozen sweet corn from Carpathian farms — kernels or cob, blanched, free-flowing. HACCP & Organic, MOQ 20 t. Export FCA/DAP/DDP to the EU."
 		},
 		"heading": "IQF Frozen Sweet Corn",
 		"description": [
@@ -1349,7 +1349,7 @@
 			"cleaning": "Sorted and cleaned; damaged kernels, cob residue, husks and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 10 kg carton boxes",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -1375,7 +1375,7 @@
 	"frozenBlackCurrants": {
 		"meta": {
 			"title": "IQF Frozen Blackcurrants | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen blackcurrants (Ribes nigrum) — high vitamin C, for juice & processing. Carpathian origin, HACCP & Organic, MOQ 500 kg. Export FCA/DAP/DDP EU."
+			"description": "Bulk IQF frozen blackcurrants (Ribes nigrum) — high vitamin C, for juice & processing. Carpathian origin, HACCP & Organic, MOQ 20 t. Export FCA/DAP/DDP EU."
 		},
 		"heading": "IQF Frozen Blackcurrants",
 		"description": [
@@ -1397,7 +1397,7 @@
 			"cleaning": "Sorted and cleaned; stalks, leaves and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 400 kg industrial octabins",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -1423,7 +1423,7 @@
 	"frozenChokeberries": {
 		"meta": {
 			"title": "IQF Frozen Aronia / Chokeberries | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF frozen aronia / chokeberries (Aronia melanocarpa) — high polyphenols & anthocyanins, for juice & extract. Carpathian, HACCP, MOQ 500 kg. FCA/DAP/DDP EU."
+			"description": "Bulk IQF frozen aronia / chokeberries (Aronia melanocarpa) — high polyphenols & anthocyanins, for juice & extract. Carpathian, HACCP, MOQ 20 t. FCA/DAP/DDP EU."
 		},
 		"heading": "IQF Frozen Chokeberries",
 		"description": [
@@ -1445,7 +1445,7 @@
 			"cleaning": "Cleaned: stalks, leaves and foreign matter removed; uncleaned as agreed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 400 kg industrial octabins",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -1471,7 +1471,7 @@
 	"frozenWildBogBilberries": {
 		"meta": {
 			"title": "IQF Frozen Wild Bog Bilberries | Bulk Supplier from Ukraine",
-			"description": "Bulk IQF wild bog bilberries (Vaccinium uliginosum) — hand-picked in the Carpathians, deep colour, high anthocyanins. HACCP, MOQ 500 kg. FCA/DAP/DDP EU."
+			"description": "Bulk IQF wild bog bilberries (Vaccinium uliginosum) — hand-picked in the Carpathians, deep colour, high anthocyanins. HACCP, MOQ 20 t. FCA/DAP/DDP EU."
 		},
 		"heading": "IQF Frozen Wild Bog Bilberries",
 		"description": [
@@ -1493,7 +1493,7 @@
 			"cleaning": "Sorted and cleaned; stalks, leaves, unripe berries and foreign matter removed",
 			"storage": "–18 °C or below",
 			"packaging": "25 kg multi-layer paper bags or 400 kg industrial octabins",
-			"moq": "500 kg",
+			"moq": "20 t",
 			"traceability": "Batch-level traceability from harvest to finished product",
 			"foodSafety": "HACCP-based processing",
 			"organic": "Organic-certified lots available on request, subject to availability",
@@ -1524,7 +1524,8 @@
 	"ourCertificates": {
 		"desc": "We adhere to the highest safety and quality standards, confirmed by our HACCP and Organic certificates. Our products are made from carefully selected raw materials and undergo multi-stage control at every stage of production. These international certifications ensure that our berries, fruits, and vegetables are natural, safe, and fully compliant with the requirements of organic production.",
 		"viewCertificate": "View certificate",
-		"downloadCertificate": "Download certificate"
+		"downloadCertificate": "Download certificate",
+		"verifyCertificate": "Verify certificate"
 	},
 
 	"footer": {

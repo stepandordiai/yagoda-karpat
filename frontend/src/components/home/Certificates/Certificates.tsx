@@ -41,6 +41,7 @@ export default async function Certificates() {
 									href={certificate.url}
 									target="_blank"
 									rel="noopener noreferrer"
+									aria-label={t("ourCertificates.verifyCertificate")}
 								>
 									<LinkIcon />
 								</a>

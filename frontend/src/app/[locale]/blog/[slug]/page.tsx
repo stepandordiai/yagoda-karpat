@@ -17,9 +17,6 @@ export function generateStaticParams() {
 	);
 }
 
-// TODO: LEARN THIS
-export const dynamicParams = false;
-
 export async function generateMetadata({
 	params,
 }: BlogPageProps): Promise<Metadata> {

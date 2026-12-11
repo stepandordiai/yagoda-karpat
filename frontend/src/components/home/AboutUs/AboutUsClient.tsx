@@ -3,16 +3,15 @@
 import { useTranslations } from "next-intl";
 import { useEffect } from "react";
 
-const dateNow = new Date();
-const companyEstablishedDate = new Date("2010-01-01");
-const diffInYears =
-	dateNow.getFullYear() - companyEstablishedDate.getFullYear();
-
 type AboutUsClientProps = {
 	productsLength: number;
+	years: number;
 };
 
-export default function AboutUsClient({ productsLength }: AboutUsClientProps) {
+export default function AboutUsClient({
+	productsLength,
+	years,
+}: AboutUsClientProps) {
 	const t = useTranslations("about_us");
 
 	// FIXME:
@@ -59,8 +58,8 @@ export default function AboutUsClient({ productsLength }: AboutUsClientProps) {
 		<dl className="about-us__stats">
 			<div className="stats-card">
 				<dt>{t("years")}</dt>
-				<dd className="counter" data-value={diffInYears}>
-					{diffInYears}
+				<dd className="counter" data-value={years}>
+					{years}
 				</dd>
 			</div>
 			<div className="stats-card">

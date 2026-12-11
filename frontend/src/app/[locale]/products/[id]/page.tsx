@@ -10,8 +10,6 @@ import Breadcrumbs from "@/components/common/Breadcrumbs/Breadcrumbs";
 import Faqs from "@/components/Faqs/Faqs";
 import "./ProductPage.scss";
 
-export const dynamicParams = false;
-
 const productPageFaqs = [
 	{
 		q: "faq.productPage.q.1",
@@ -123,70 +121,6 @@ export default async function ProductPage({ params }: ProductPageProps) {
 			el.name !== product.name
 		);
 	});
-
-	// const jsonLd = {
-	// 	"@context": "https://schema.org",
-	// 	"@type": "Product",
-	// 	name: t(product.name),
-	// 	description: t(product.metaDescription),
-	// 	url: `${BASE_URL}/${locale}/products/${product.id}`,
-	// 	image: product.variants.flatMap((v) => {
-	// 		const grades = "grades" in v ? v.grades : undefined;
-	// 		if (grades?.length) {
-	// 			return grades.flatMap((g) =>
-	// 				(g.images ?? []).map((img) => `${BASE_URL}${img}`),
-	// 			);
-	// 		}
-	// 		return (v.images ?? []).map((img) => `${BASE_URL}${img}`);
-	// 	}),
-	// 	category: t(product.type),
-	// 	alternateName: product.latName,
-	// 	brand: { "@id": `${BASE_URL}/#organization` },
-	// 	manufacturer: { "@id": `${BASE_URL}/#organization` },
-	// 	countryOfOrigin: {
-	// 		"@type": "Country",
-	// 		name: "Ukraine",
-	// 	},
-	// 	hasCertification: [
-	// 		{
-	// 			"@type": "Certification",
-	// 			name: "HACCP",
-	// 			issuedBy: { "@type": "Organization", name: "HACCP Authority" },
-	// 		},
-	// 		...(product.isOrganic
-	// 			? [
-	// 					{
-	// 						"@type": "Certification",
-	// 						name: "Organic Standard",
-	// 						issuedBy: { "@type": "Organization", name: "Organic Standard" },
-	// 						url: `${BASE_URL}/pdf/yagoda-karpat-organic-certificate.pdf`,
-	// 					},
-	// 				]
-	// 			: []),
-	// 	],
-	// 	additionalProperty: [
-	// 		{
-	// 			"@type": "PropertyValue",
-	// 			name: "Minimum Order Quantity",
-	// 			value: "500 kg",
-	// 		},
-	// 		{
-	// 			"@type": "PropertyValue",
-	// 			name: "Storage Temperature",
-	// 			value: "-18°C",
-	// 		},
-	// 		{
-	// 			"@type": "PropertyValue",
-	// 			name: "Packaging Options",
-	// 			value: "25 kg multi-layer paper bags; 400 kg industrial octabins",
-	// 		},
-	// 		{
-	// 			"@type": "PropertyValue",
-	// 			name: "Delivery Terms",
-	// 			value: "FCA, DAP, DDP",
-	// 		},
-	// 	],
-	// };
 
 	return (
 		<main>
