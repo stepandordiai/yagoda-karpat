@@ -2,31 +2,28 @@
 
 import { useRef, useState, useEffect } from "react";
 import { useLocale } from "next-intl";
-import { useRouter, usePathname } from "@/i18n/navigation"; // Використовуйте ваш файл routing
+import { useRouter, usePathname } from "@/i18n/navigation";
 import classNames from "classnames";
 import "./LngSelect.scss";
 
-const languages = [
-	{ code: "uk", name: "UA", fullName: "Українська" },
-	{ code: "en", name: "EN", fullName: "English" },
-	{ code: "cs", name: "CZ", fullName: "Čeština" },
-	{ code: "de", name: "DE", fullName: "Deutsch" },
-	{ code: "pl", name: "PL", fullName: "Polski" },
+const locales = [
+	{ code: "en", label: "English" },
+	{ code: "de", label: "Deutsch" },
+	{ code: "pl", label: "Polski" },
+	{ code: "cs", label: "Čeština" },
+	{ code: "uk", label: "Українська" },
 ];
 
 const LngSelect = () => {
-	const locale = useLocale(); // Отримуємо поточну мову (uk або en)
+	const locale = useLocale();
 	const router = useRouter();
 	const pathname = usePathname();
 	const lngSelectRef = useRef<HTMLDivElement | null>(null);
 
 	const [isVisible, setIsVisible] = useState(false);
 
-	// Знаходимо дані поточної мови для відображення на кнопці
-	const currentLng =
-		languages.find((lng) => lng.code === locale) || languages[0];
+	const currentLng = locales.find((lng) => lng.code === locale) || locales[0];
 
-	// Закриття дропдауну при кліку поза ним
 	useEffect(() => {
 		const handleClickOutside = (e: MouseEvent) => {
 			if (
@@ -42,8 +39,6 @@ const LngSelect = () => {
 
 	const handleLanguageChange = (newLocale: string) => {
 		setIsVisible(false);
-		// next-intl сама оновить URL, зберігши поточний шлях
-		// Наприклад: /uk/about -> /en/about
 		router.replace(pathname, { locale: newLocale });
 	};
 
@@ -55,18 +50,15 @@ const LngSelect = () => {
 					"lng-select__btn--active": isVisible,
 				})}
 			>
-				<span>{currentLng.name}</span>
-				<span> - </span>
-				<span>{currentLng.fullName}</span>
+				{currentLng.label}
 			</button>
-
 			<ul
 				className={classNames("lng-select__dd", {
 					"lng-select__dd--active": isVisible,
 				})}
 				hidden={!isVisible}
 			>
-				{languages.map((lng) => (
+				{locales.map((lng) => (
 					<li
 						key={lng.code}
 						onClick={() => handleLanguageChange(lng.code)}
@@ -74,9 +66,7 @@ const LngSelect = () => {
 							"lng-select__option--active": locale === lng.code,
 						})}
 					>
-						<span>{lng.name}</span>
-						<span> - </span>
-						<span>{lng.fullName}</span>
+						{lng.label}
 					</li>
 				))}
 			</ul>
