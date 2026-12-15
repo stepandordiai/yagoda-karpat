@@ -13,6 +13,7 @@ import ScrollToTop from "@/utils/ScrollToTop";
 import CookieBanner from "@/components/CookieBanner/CookieBanner";
 import { setRequestLocale } from "next-intl/server";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "@/scss/globals.scss";
 
 const montserrat = Montserrat({
@@ -70,6 +71,7 @@ export default async function LocaleLayout({
           `}
 				</Script>
 				<Analytics />
+				<SpeedInsights />
 			</body>
 		</html>
 	);
